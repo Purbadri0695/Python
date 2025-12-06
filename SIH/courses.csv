@@ -1,0 +1,11 @@
+course_name,skills,duration_weeks,nsqf_level,project,cost_level
+Intro to Python,Python,4,4,Analyze sales data with Python,Low
+SQL Basics,SQL,4,4,Query a sample database,Low
+Data Visualization with Tableau,Data Visualization,5,5,Create a sales dashboard,Medium
+HTML & CSS Basics,"HTML,CSS",3,4,Build a simple website,Low
+JavaScript Fundamentals,JavaScript,4,5,Add interactivity to a website,Medium
+Electrical Safety Basics,Electrical Safety,3,4,Check home electrical circuits safely,Low
+Circuit Handling 101,Circuit Knowledge,4,4,Assemble a simple electrical circuit,Medium
+AutoCAD Essentials,AutoCAD,4,5,Design a simple mechanical part,High
+Mechanical Design Basics,Mechanical Design,5,5,Design a mechanical assembly,High
+Material Science Fundamentals,Material Science,4,4,Analyze material properties,Medium
